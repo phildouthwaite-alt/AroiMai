@@ -1,1 +1,17 @@
-{"name":"aroimai","compatibility_date":"2026-12-23","assets":{"directory":"./public"}}
+{
+  "name": "aroimai",
+  "compatibility_date": "2026-12-23",
+  "assets": {
+    "directory": "./public"
+  },
+  "routes": [
+    {
+      "pattern": "aroimai.eu",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.aroimai.eu",
+      "custom_domain": true
+    }
+  ]
+}
